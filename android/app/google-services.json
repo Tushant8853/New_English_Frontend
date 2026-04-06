@@ -1,0 +1,29 @@
+{
+    "project_info": {
+      "project_number": "417914426688",
+      "project_id": "englishguru-f2bb3",
+      "storage_bucket": "englishguru-f2bb3.firebasestorage.app"
+    },
+    "client": [
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:417914426688:android:ff4e490b320b5b684e56a5",
+          "android_client_info": {
+            "package_name": "com.gumbo.english"
+          }
+        },
+        "oauth_client": [],
+        "api_key": [
+          {
+            "current_key": "AIzaSyAAbsPRqdJ1gIvFU1Z2iYUyY9iWue2CZpc"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": []
+          }
+        }
+      }
+    ],
+    "configuration_version": "1"
+  }

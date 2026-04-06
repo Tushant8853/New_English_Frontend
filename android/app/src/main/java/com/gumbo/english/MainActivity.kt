@@ -1,4 +1,4 @@
-package com.englishguru
+package com.gumbo.english
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
